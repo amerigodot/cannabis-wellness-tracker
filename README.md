@@ -141,8 +141,9 @@ Multi-axis symptom and activity trend visualization highlighting correlation bet
 -   **AI Act Alignment:** Engineered to align with **EU AI Act** requirements for **High-Risk AI Systems** in healthcare, prioritizing transparency, robustness, and human-in-the-loop oversight.
 -   **Audit Logs:** HIPAA-ready logging for all clinical decision support events.
 
-## 📄 License
-This project is licensed under the [Apache License 2.0](./LICENSE).
+## 📄 License & Model Terms
+- **Application Source Code:** Licensed under the [Apache License 2.0](./LICENSE).
+- **Upstream Edge AI Weights & Clinical Citations:** `gemma-2-2b-it-q4f16_1-MLC` weights loaded at runtime are governed by the **Gemma Terms of Use** (`ai.google.dev/gemma/terms`). See [NOTICE](./NOTICE) for mandatory redistribution disclosures, Prohibited Use Policy pass-through, and clinical guideline non-endorsement notices.
 
 ## 🛡️ Disclaimer
 This application is for informational purposes only. It does not provide medical advice.
